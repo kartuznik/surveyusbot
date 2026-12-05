@@ -10,9 +10,11 @@
 | Паспорт | |
 |---|---|
 | **Уровень** | Level 1 — Simple bot (FSM/handlers, анкеты и роли, без LangGraph) |
-| **Статус** | active |
+| **Статус** | inactive — законсервирован |
 | **Ценность** | Self-hosted опросы в Telegram: создание анкет, ответы, рассылки, веб-экспорт и самодиагностика |
 | **Актуализация README** | 2026-08-06 · changelog ниже (`v1.1.0`, 2026-06-19) · [история коммитов](https://github.com/kartuznik/surveyusbot/commits/main) |
+
+Не запущен ни на каком хосте с 29.11.2026; актуальное состояние — в [файле состояния standards](https://github.com/kartuznik/standards/blob/main/STATE.md).
 
 Операции (systemd deploy, backup/restore, ротация ключей, инциденты, rollback): [docs/RUNBOOK.md](docs/RUNBOOK.md).
 
